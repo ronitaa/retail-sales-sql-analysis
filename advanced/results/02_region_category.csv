@@ -1,0 +1,13 @@
+region,category,orders,revenue,profit,margin_pct,share_of_region_pct,profit_rank
+East,Home,97,22383.5,6537.5,29.21,59.69,1
+East,Electronics,81,12619.0,4820.0,38.2,33.65,2
+East,Office,94,2496.4,1433.4,57.42,6.66,3
+North,Electronics,105,15936.0,6171.0,38.72,54.11,1
+North,Home,58,11336.5,3289.5,29.02,38.49,2
+North,Office,75,2181.2,1242.2,56.95,7.41,3
+South,Electronics,74,12363.0,4874.0,39.42,41.58,1
+South,Home,73,15257.5,4486.5,29.41,51.32,2
+South,Office,69,2109.6,1194.6,56.63,7.1,3
+West,Home,79,16667.0,5074.0,30.44,51.5,1
+West,Electronics,84,12750.0,4955.0,38.86,39.4,2
+West,Office,111,2946.4,1697.4,57.61,9.1,3

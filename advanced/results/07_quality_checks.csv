@@ -1,0 +1,8 @@
+check_name,failures
+Duplicate order IDs,0
+Unmatched order dimensions,0
+Invalid quantity or discount,0
+Invalid date,0
+Negative sales revenue,0
+Invalid product prices or costs,0
+Foreign key violations,0
