@@ -1,7 +1,9 @@
 # Retail Sales & Profitability | SQL Analytics
 
-An end-to-end, reproducible analytics portfolio project: relational data modeling, SQL business metrics, window functions, customer segmentation, data validation and visualization. Built as an AI-assisted learning project using synthetic retail data.
-
+An end-to-end SQL analytics portfolio project focused on
+relational database design, advanced SQL queries, business
+performance analysis, customer segmentation, data validation,
+and visualization using synthetic retail data.
 ![Retail analytics dashboard](advanced/charts/dashboard.png)
 
 ## Business questions
