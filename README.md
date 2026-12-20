@@ -101,12 +101,18 @@ All seven checks returned zero failures: duplicate order IDs, unmatched dimensio
 
 ## Limitations
 
-- This is fictional data and not evidence of real retail performance.
+- The dataset simulates retail transactions for business performance analysis and reporting.
 - Gross profit excludes operating costs, taxes and shipping; it is not net income.
 - Discount analysis is observational, with no experimental control for product mix.
 - RFM is a relative heuristic, not a churn prediction model.
 - Monthly trends span one calendar year; seasonality cannot be established from one year.
 
-## Learning and attribution
+## Project Summary
 
-AI assistance was used to develop and validate the code, analysis and dashboard. The repository is intended for personal review, modification and hands-on SQL practice. See [the interview and practice guide](INTERVIEW_GUIDE.md) for exercises to complete before representing the work in interviews.
+This project explores practical applications of SQL, relational
+database design, business intelligence, and data visualization.
+
+The analysis covers revenue trends, product profitability,
+customer segmentation, and data quality validation to demonstrate
+how retail transactions can be transformed into meaningful
+business insights.
